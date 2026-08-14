@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+benchmarks/results/
+*.egg-info/
